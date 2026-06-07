@@ -1,0 +1,26 @@
+# Core data stack
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+
+# Web scraping & API
+requests>=2.30
+beautifulsoup4>=4.12
+lxml>=4.9
+
+# Plotting
+matplotlib>=3.7
+seaborn>=0.13
+
+# Time series & statistics
+statsmodels>=0.14
+
+# Classical ML
+scikit-learn>=1.3
+xgboost>=2.0
+
+# Deep learning (CPU build is sufficient)
+torch>=2.0
+
+# Reporting
+python-docx>=1.0

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this work or its results, please cite as below."
+title: "Forecasting Monthly Player Counts of Steam Multiplayer Games Using Machine Learning and Time Series Methods"
+type: software
+authors:
+  - family-names: "Güneş"
+    given-names: "Mehmet Ali"
+    affiliation: "Time Series Final Project"
+date-released: 2026-05-19
+license: MIT
+repository-code: "https://github.com/aanomali/steam-multiplayer-forecasting"
+abstract: >
+  A reproducible multi-model time-series forecasting pipeline for monthly Steam
+  multiplayer game player counts. Compares naive baselines, classical models
+  (SARIMA, ETS), pooled machine learning (Ridge, Random Forest, XGBoost), and
+  deep learning (LSTM) on 362 games × 13 years of monthly history. Introduces a
+  diff-target reformulation that lets XGBoost beat the naive baseline by ~5%
+  MASE on average across 4 rolling-origin cross-validation folds.
+keywords:
+  - time-series-forecasting
+  - machine-learning
+  - xgboost
+  - lstm
+  - mase
+  - steam
+  - sarima
+  - ets
+  - cross-validation
